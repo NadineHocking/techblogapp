@@ -14,10 +14,6 @@ Post.init(
       type: DataTypes.TEXT,
       allowNull: false,
     },
-    postedBy: {
-      type: DataTypes.TEXT,
-      allowNull: false,
-    },
     createdOn: {
       type: DataTypes.DATE,
       allowNull: false,

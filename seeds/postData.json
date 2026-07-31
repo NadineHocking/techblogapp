@@ -1,0 +1,6 @@
+[
+  { "title": "Why REST APIs Still Matter", "content": "REST remains one of the simplest ways to expose data over HTTP.", "user_index": 0, "category_name": "Web Development" },
+  { "title": "Getting Started with Sequelize", "content": "Sequelize gives you a model-based way to talk to MySQL.", "user_index": 0, "category_name": "Web Development" },
+  { "title": "My First Year as a Developer", "content": "Here's what I learned about code review and imposter syndrome.", "user_index": 1, "category_name": "Career Advice" },
+  { "title": "Docker for Beginners", "content": "A gentle introduction to containerizing your app.", "user_index": 1, "category_name": "DevOps" }
+]
