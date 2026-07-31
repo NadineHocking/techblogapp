@@ -2,10 +2,13 @@ const router = require("express").Router();
 const { User } = require("../models");
 const { signToken, authMiddleware } = require("../utils/auth");
 
-// Get current authenticated user
+// GET /me
+
 router.get("/me", authMiddleware, async (req, res) => {
   try {
-    const user = await User.getOne(req.user.id);
+    const user = await User.findByPk(req.user.id, {
+      attributes: { exclude: ["password"] },
+    });
     if (!user) return res.status(401).json({ message: "Token expired" });
     return res.status(200).json({ user });
   } catch (err) {
@@ -13,26 +16,25 @@ router.get("/me", authMiddleware, async (req, res) => {
   }
 });
 
-// GET the User record
 router.get("/:id", async (req, res) => {
-  console.log("looking for user", req.params.id);
   try {
-    const userData = await User.getOne(req.params.id);
-
+    const userData = await User.findByPk(req.params.id, {
+      attributes: { exclude: ["password"] },
+    });
     if (!userData) {
       res.status(404).json({ message: "No User found with this id" });
       return;
     }
-
     res.status(200).json(userData);
   } catch (err) {
     res.status(500).json(err);
   }
 });
 
+
 router.get("/", authMiddleware, async (req, res) => {
   try {
-    const users = await User.findAll();
+    const users = await User.findAll({ attributes: { exclude: ["password"] } });
     res.status(200).json(users);
   } catch (err) {
     res.status(400).json(err);
