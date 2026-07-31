@@ -23,16 +23,24 @@
     </div>
 
     <div class="container hidden" id="app-container">
-        <h2>Welcome</h2>
+        <h2>Welcome, <span id="current-username"></span></h2>
         <button onclick="logout()">Logout</button>
         <hr>
-        <h2>Create a Post</h2>
+
+        <h2 id="form-heading">Create a Post</h2>
+        <input type="hidden" id="post-id">
         <input type="text" id="post-title" placeholder="Title">
+        <select id="post-category"></select>
         <textarea id="post-content" placeholder="Content"></textarea>
-        <button onclick="createPost()">Submit Post</button>
+        <button id="post-submit-btn" onclick="submitPost()">Submit Post</button>
+        <button id="post-cancel-btn" class="hidden" onclick="resetPostForm()">Cancel edit</button>
         <hr>
+
         <h2>Posts</h2>
-        <button onclick="fetchPosts()">Load Posts</button>
+        <label for="category-filter">Filter by category:</label>
+        <select id="category-filter" onchange="fetchPosts()">
+            <option value="">All categories</option>
+        </select>
         <div id="posts"></div>
     </div>
 

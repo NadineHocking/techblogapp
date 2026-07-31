@@ -92,7 +92,8 @@ router.post("/login", async (req, res) => {
     }
 
     const token = signToken(userData);
-    res.status(200).json({ token, userData });
+    const { id, username, email } = userData;
+    res.status(200).json({ token, userData: { id, username, email } });
   } catch (err) {
     console.log(err);
     res.status(400).json(err);

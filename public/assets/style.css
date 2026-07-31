@@ -46,3 +46,19 @@ input[type="submit"] {
 .hidden {
     display: none;
 }
+
+.post {
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    padding: 12px 0;
+}
+
+.post-actions {
+    margin-top: 8px;
+}
+
+.post-actions button {
+    width: auto;
+    margin-right: 8px;
+    padding: 6px 12px;
+}

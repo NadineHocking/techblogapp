@@ -1,6 +1,11 @@
 [
-  { "title": "Why REST APIs Still Matter", "content": "REST remains one of the simplest ways to expose data over HTTP.", "user_index": 0, "category_name": "Web Development" },
-  { "title": "Getting Started with Sequelize", "content": "Sequelize gives you a model-based way to talk to MySQL.", "user_index": 0, "category_name": "Web Development" },
-  { "title": "My First Year as a Developer", "content": "Here's what I learned about code review and imposter syndrome.", "user_index": 1, "category_name": "Career Advice" },
-  { "title": "Docker for Beginners", "content": "A gentle introduction to containerizing your app.", "user_index": 1, "category_name": "DevOps" }
+  { "title": "Finding Calm Through Morning Yoga", "content": "Starting your day with just 15 minutes of gentle yoga can improve flexibility, increase circulation, and create a sense of calm before the day begins. A simple routine of Cat-Cow, Downward Dog, and Child's Pose is perfect for beginners.", "user_index": 0, "category_name": "Beginner Yoga" },
+  { "title": "5 Breathing Techniques to Reduce Stress", "content": "Breathwork, or pranayama, is a powerful way to calm the nervous system. Techniques such as Box Breathing, Alternate Nostril Breathing, and Ujjayi Breath can help reduce anxiety and improve focus throughout the day.", "user_index": 0, "category_name": "Breathwork" },
+  { "title": "Why Consistency Matters More Than Intensity", "content": "You don't need a 90-minute yoga session every day to experience the benefits. Practising for just 20 minutes consistently will build strength, flexibility, and mindfulness over time.", "user_index": 1, "category_name": "Yoga Lifestyle" },
+  { "title": "Understanding the Benefits of Sun Salutations", "content": "Sun Salutations are a flowing sequence of poses that warm the body, improve cardiovascular health, and build full-body strength. They're an excellent foundation for both beginners and experienced practitioners.", "user_index": 1, "category_name": "Yin Yoga Practice" },
+  { "title": "Choosing the Right Yoga Mat", "content": "A good yoga mat can make a significant difference in your practice. Look for one that provides adequate cushioning, is easy to clean, and offers good grip.", "user_index": 0, "category_name": "Yoga Practice" },
+  { "title": "Yoga for Better Sleep", "content": "Gentle evening stretches combined with deep breathing can help prepare your body for restful sleep. Poses such as Legs Up the Wall, Reclining Butterfly, and Supported Child's Pose encourage relaxation before bedtime.", "user_index": 1, "category_name": "Wellness" },
+  { "title": "The Role of Mindfulness in Yoga", "content": "Mindfulness is the practice of being present in the moment. Incorporating mindfulness into your yoga practice can enhance your awareness, reduce stress, and improve overall well-being.", "user_index": 1, "category_name": "Mindfulness" }
+
+
 ]
