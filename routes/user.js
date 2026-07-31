@@ -44,9 +44,9 @@ router.get("/", authMiddleware, async (req, res) => {
 router.post("/", async (req, res) => {
   try {
     const userData = await User.create(req.body);
-
     const token = signToken(userData);
-    res.status(200).json({ token, userData });
+    const { id, username, email } = userData;
+    res.status(200).json({ token, userData: { id, username, email } });
   } catch (err) {
     res.status(400).json(err);
   }
