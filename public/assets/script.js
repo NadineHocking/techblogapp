@@ -12,7 +12,7 @@ function register() {
   const username = document.getElementById("username").value;
   const email = document.getElementById("email").value;
   const password = document.getElementById("password").value;
-  fetch("http://localhost:3001/api/users", {
+  fetch("/api/users", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ username, email, password }),
@@ -38,7 +38,7 @@ function register() {
 function login() {
   const email = document.getElementById("login-email").value;
   const password = document.getElementById("login-password").value;
-  fetch("http://localhost:3001/api/users/login", {
+  fetch("/api/users/login", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ email, password }),
@@ -60,7 +60,7 @@ function login() {
 }
 
 function logout() {
-  fetch("http://localhost:3001/api/users/logout", {
+  fetch("/api/users/logout", {
     method: "POST",
     headers: { Authorization: `Bearer ${token}` },
   }).then(() => {
@@ -74,7 +74,7 @@ function logout() {
 }
 
 function loadCategories() {
-  return fetch("http://localhost:3001/api/categories")
+  return fetch("/api/categories")
     .then((res) => res.json())
     .then((data) => {
       categories = data;
@@ -103,7 +103,7 @@ function fetchPosts() {
   const categoryId = document.getElementById("category-filter").value;
   const query = categoryId ? `?category=${categoryId}` : "";
 
-  fetch(`http://localhost:3001/api/posts${query}`)
+  fetch(`/api/posts${query}`)
     .then((res) => res.json())
     .then((posts) => {
       const postsContainer = document.getElementById("posts");
@@ -149,8 +149,8 @@ function submitPost() {
   const categoryId = document.getElementById("post-category").value || null;
 
   const url = id
-    ? `http://localhost:3001/api/posts/${id}`
-    : "http://localhost:3001/api/posts";
+    ? `/api/posts/${id}`
+    : "/api/posts";
   const method = id ? "PUT" : "POST";
 
   fetch(url, {
@@ -173,7 +173,7 @@ function submitPost() {
 }
 
 function startEditPost(id) {
-  fetch(`http://localhost:3001/api/posts/${id}`)
+  fetch(`/api/posts/${id}`)
     .then((res) => res.json())
     .then((post) => {
       document.getElementById("post-id").value = post.id;
@@ -199,7 +199,7 @@ function resetPostForm() {
 
 function deletePost(id) {
   if (!confirm("Delete this post?")) return;
-  fetch(`http://localhost:3001/api/posts/${id}`, {
+  fetch(`/api/posts/${id}`, {
     method: "DELETE",
     headers: { Authorization: `Bearer ${token}` },
   })
